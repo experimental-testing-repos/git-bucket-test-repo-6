@@ -1,3 +1,4 @@
+// updated lexer
 pub fn tokenize(src: &str) -> Vec<&str> {
-    src.split_whitespace().collect()
+    src.split(|c: char| c.is_whitespace()).filter(|s| !s.is_empty()).collect()
 }
