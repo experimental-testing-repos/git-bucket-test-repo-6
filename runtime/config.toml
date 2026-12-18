@@ -1,3 +1,4 @@
-max_workers = 4
-heap_limit_mb = 512
-strict_mode = false
+max_workers = 64
+heap_limit_mb = 4096
+strict_mode = true
+# from stack/config-override-1
